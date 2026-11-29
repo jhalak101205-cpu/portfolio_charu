@@ -1,10 +1,10 @@
 /* ==========================================================================
-   SIMPLE, CLEAN MODERN PORTFOLIO — UIMAVEN.ART COLOR PALETTE
-   Palette:
+   JHALAK YADAV PORTFOLIO — SIMPLE, CLEAN MODERN DESIGN
+   Color Palette (uimaven.art):
    - Background: Soft Warm Off-White (#F7F5F0) & Pure Surface (#FFFFFF)
    - Primary Accent: Vibrant Orange (#F3670E)
    - Secondary Accent: Electric Cobalt Blue (#002AF0)
-   - Text: Deep Charcoal (#111318) & Muted Slate (#5E626E)
+   - Text: Deep Charcoal (#111318) & Muted Slate (#5A5E6B)
    ========================================================================== */
 
 :root {
@@ -71,6 +71,15 @@ body {
   color: var(--accent-blue);
 }
 
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+  background: var(--bg-main);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--accent-blue);
+}
+
 /* ==========================================
    BUTTONS
    ========================================== */
@@ -88,6 +97,11 @@ body {
   cursor: pointer;
   border: 1.5px solid transparent;
   transition: all 0.2s ease;
+}
+
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 0.86rem;
 }
 
 .btn-primary {
@@ -172,6 +186,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
 
 .logo {
@@ -190,13 +205,13 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 28px;
 }
 
 .nav-link {
   text-decoration: none;
   color: var(--text-secondary);
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 500;
   transition: color 0.15s ease;
 }
@@ -204,6 +219,12 @@ body {
 .nav-link:hover,
 .nav-link.active {
   color: var(--accent-orange);
+}
+
+.nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 /* ==========================================
@@ -215,7 +236,7 @@ body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.85fr;
+  grid-template-columns: 1.25fr 0.8fr;
   gap: 56px;
   align-items: center;
 }
@@ -243,7 +264,7 @@ body {
 
 .hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 4vw, 3.35rem);
+  font-size: clamp(2.1rem, 3.8vw, 3.2rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.03em;
@@ -251,16 +272,16 @@ body {
 }
 
 .hero-description {
-  font-size: 1.08rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
-  max-width: 56ch;
+  max-width: 60ch;
   margin-bottom: 32px;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 12px;
   margin-bottom: 44px;
 }
 
@@ -296,7 +317,7 @@ body {
 }
 
 .profile-placeholder {
-  min-height: 440px;
+  min-height: 430px;
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   box-shadow: var(--shadow-soft);
@@ -387,20 +408,32 @@ body {
   flex-direction: column;
 }
 
+.project-card-wide {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
 .project-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-hover);
 }
 
 .project-placeholder {
-  min-height: 250px;
+  min-height: 230px;
   border: none;
   border-bottom: 1.5px dashed var(--border-light);
   border-radius: 0;
 }
 
+.project-card-wide .project-placeholder {
+  border-bottom: none;
+  border-right: 1.5px dashed var(--border-light);
+  min-height: 100%;
+}
+
 .project-body {
-  padding: 24px 28px 28px;
+  padding: 26px 28px 28px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -410,6 +443,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   margin-bottom: 12px;
 }
 
@@ -432,21 +466,48 @@ body {
 
 .project-year {
   font-size: 0.84rem;
+  font-weight: 600;
   color: var(--text-muted);
 }
 
 .project-title {
   font-family: var(--font-heading);
-  font-size: 1.3rem;
+  font-size: 1.28rem;
   font-weight: 700;
   margin-bottom: 10px;
+  line-height: 1.3;
 }
 
-.project-desc {
+.project-stack {
+  font-size: 0.88rem;
+  color: var(--accent-blue);
+  background: var(--accent-blue-soft);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+}
+
+.project-bullets {
+  padding-left: 18px;
   color: var(--text-secondary);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   margin-bottom: 20px;
   flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-bullets li strong {
+  color: var(--text-primary);
+}
+
+.project-links-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-light);
 }
 
 .project-link {
@@ -454,62 +515,75 @@ body {
   align-items: center;
   gap: 6px;
   font-family: var(--font-heading);
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 700;
-  color: var(--accent-blue);
+  color: var(--accent-orange);
   text-decoration: none;
 }
 
 .project-link:hover {
-  color: var(--accent-orange);
+  color: var(--accent-blue);
 }
 
 /* ==========================================
-   ABOUT & SKILLS SECTION
+   ABOUT & TECHNICAL SKILLS SECTION
    ========================================== */
 .about-grid {
   display: grid;
-  grid-template-columns: 0.95fr 1.15fr;
+  grid-template-columns: 0.85fr 1.25fr;
   gap: 56px;
-  align-items: center;
+  align-items: start;
 }
 
 .about-placeholder {
-  min-height: 380px;
-  background-color: var(--bg-main);
+  min-height: 420px;
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-soft);
 }
 
 .about-paragraph {
   color: var(--text-secondary);
   font-size: 1rem;
-  margin-top: 16px;
+  margin-top: 12px;
+  margin-bottom: 24px;
 }
 
-.skills-block {
-  margin-top: 32px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border-light);
+.skills-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-group {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-soft);
 }
 
 .skills-heading {
   font-family: var(--font-heading);
-  font-size: 1rem;
+  font-size: 0.92rem;
   font-weight: 700;
-  margin-bottom: 14px;
+  color: var(--accent-orange);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
 }
 
 .skills-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .skill-chip {
   background: var(--bg-main);
   border: 1px solid var(--border-light);
-  padding: 7px 15px;
+  padding: 6px 13px;
   border-radius: var(--radius-pill);
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 500;
   color: var(--text-primary);
 }
@@ -531,12 +605,11 @@ body {
 }
 
 .resume-card {
-  background: var(--bg-surface);
+  background: var(--bg-main);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   padding: 24px;
   margin-bottom: 16px;
-  box-shadow: var(--shadow-soft);
 }
 
 .resume-top {
@@ -549,12 +622,13 @@ body {
 
 .resume-role {
   font-family: var(--font-heading);
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   font-weight: 700;
 }
 
 .resume-date {
   font-size: 0.84rem;
+  font-weight: 600;
   color: var(--text-muted);
   white-space: nowrap;
 }
@@ -568,6 +642,19 @@ body {
 .resume-summary {
   font-size: 0.92rem;
   color: var(--text-secondary);
+}
+
+.achievement-list {
+  padding-left: 18px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.achievement-list strong {
+  color: var(--text-primary);
 }
 
 /* ==========================================
@@ -595,7 +682,14 @@ body {
 .contact-text {
   color: var(--text-secondary);
   margin-bottom: 24px;
-  max-width: 42ch;
+  max-width: 44ch;
+}
+
+.contact-details-list {
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .email-link {
@@ -605,10 +699,25 @@ body {
   font-weight: 700;
   color: var(--accent-blue);
   text-decoration: none;
-  margin-bottom: 28px;
 }
 
 .email-link:hover {
+  color: var(--accent-orange);
+}
+
+.phone-line,
+.location-line {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.phone-line a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.phone-line a:hover {
   color: var(--accent-orange);
 }
 
@@ -621,11 +730,11 @@ body {
 .social-link {
   text-decoration: none;
   font-size: 0.86rem;
-  font-weight: 500;
-  color: var(--text-secondary);
+  font-weight: 600;
+  color: var(--text-primary);
   background: var(--bg-main);
   border: 1px solid var(--border-light);
-  padding: 8px 16px;
+  padding: 8px 18px;
   border-radius: var(--radius-pill);
   transition: all 0.15s ease;
 }
@@ -730,6 +839,17 @@ body {
   .resume-grid,
   .contact-card {
     grid-template-columns: 1fr;
+  }
+
+  .project-card-wide {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-wide .project-placeholder {
+    border-right: none;
+    border-bottom: 1.5px dashed var(--border-light);
+    min-height: 230px;
   }
 
   .profile-placeholder {

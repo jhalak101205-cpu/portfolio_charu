@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Charu — Portfolio</title>
+  <title>Jhalak Yadav — Software Developer | Full-Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -15,19 +15,20 @@
   <header class="navbar">
     <div class="container nav-container">
       <a href="#home" class="logo">
-        Charu<span class="dot">.</span>
+        Jhalak<span class="dot">.</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#home" class="nav-link active">Home</a>
-        <a href="#work" class="nav-link">Work</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#work" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Open Source &amp; Education</a>
+        <a href="#about" class="nav-link">Skills</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-cta">
-        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="https://github.com/jhalak101205-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
       </div>
     </div>
   </header>
@@ -41,42 +42,43 @@
         <div class="hero-content">
           <div class="availability-pill">
             <span class="status-dot"></span>
-            <span>Available for new opportunities</span>
+            <span>Open Source Contributor &amp; Full-Stack Developer</span>
           </div>
 
           <h1 class="hero-title">
-            Hi, I’m <span class="text-orange">[Charu / Your Name]</span> — <br />
-            <span class="text-blue">[Your Role / Title]</span>
+            Hi, I’m <span class="text-orange">Jhalak Yadav</span> — <br />
+            <span class="text-blue">Software &amp; Full-Stack Developer</span>
           </h1>
 
           <p class="hero-description">
-            [Short intro placeholder: Write 2–3 sentences about who you are, what you specialize in, and the kind of work or impact you create.]
+            Full-Stack Developer &amp; B.E. CSE (AI &amp; ML) student based in Bengaluru, India. Passionate about building real-time WebRTC/Socket.IO systems, geospatial ML platforms, interactive physics sandboxes, and contributing to open-source communities like Headlamp (Kubernetes UI), Rocket.Chat, and OpenEverest.
           </p>
 
           <div class="hero-actions">
-            <a href="#work" class="btn btn-primary">View Selected Work</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <a href="#work" class="btn btn-primary">View Featured Projects</a>
+            <a href="https://github.com/jhalak101205-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+            <a href="https://linkedin.com/in/jhalak-yadav-0b17b32b5" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
           </div>
 
           <div class="hero-stats">
             <div class="stat-item">
-              <span class="stat-num">[X+]</span>
-              <span class="stat-label">Years Experience</span>
+              <span class="stat-num">14+</span>
+              <span class="stat-label">Merged Open-Source PRs</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
-              <span class="stat-num">[XX+]</span>
-              <span class="stat-label">Projects Completed</span>
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Full-Stack Platforms</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
-              <span class="stat-num">[Location]</span>
-              <span class="stat-label">Based In</span>
+              <span class="stat-num">Bengaluru</span>
+              <span class="stat-label">Karnataka, India</span>
             </div>
           </div>
         </div>
 
-        <!-- Profile Picture Placeholder -->
+        <!-- Profile Picture Placeholder (Reserved for your photo) -->
         <div class="hero-image-wrap">
           <div class="image-placeholder profile-placeholder">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -84,15 +86,15 @@
               <circle cx="8.5" cy="8.5" r="1.5"></circle>
               <polyline points="21 15 16 10 5 21"></polyline>
             </svg>
-            <span class="placeholder-title">Your Portrait Photo</span>
-            <span class="placeholder-sub">Recommended: 800 × 960px</span>
+            <span class="placeholder-title">Jhalak Yadav — Portrait Slot</span>
+            <span class="placeholder-sub">Drop your profile picture here anytime</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==========================================
-         SELECTED WORK / PROJECTS SECTION
+         FEATURED PROJECTS SECTION
          ========================================== -->
     <section id="work" class="section">
       <div class="container">
@@ -103,103 +105,101 @@
           </div>
 
           <div class="filter-tabs">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="category-1">[Category 1]</button>
-            <button class="filter-btn" data-filter="category-2">[Category 2]</button>
-            <button class="filter-btn" data-filter="category-3">[Category 3]</button>
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="gis-ml">GIS &amp; ML</button>
+            <button class="filter-btn" data-filter="realtime">WebRTC &amp; Real-Time</button>
+            <button class="filter-btn" data-filter="physics">Physics &amp; Full-Stack</button>
           </div>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card" data-category="category-1">
+          <!-- Project 1: BhumiNexus -->
+          <article class="project-card" data-category="gis-ml">
             <div class="image-placeholder project-placeholder">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">Project 01 Cover Image</span>
-              <span class="placeholder-sub">1200 × 750px</span>
+              <span class="placeholder-title">BhumiNexus Screenshot Slot</span>
+              <span class="placeholder-sub">SIH 2026 Digital Land Governance Platform</span>
             </div>
             <div class="project-body">
               <div class="project-meta">
-                <span class="tag tag-orange">[Category 1]</span>
-                <span class="project-year">[2026]</span>
+                <span class="tag tag-orange">Full-Stack GIS &amp; ML Developer</span>
+                <span class="project-year">SIH 2026</span>
               </div>
-              <h3 class="project-title">[Project 01 Title]</h3>
-              <p class="project-desc">
-                [Brief description of Project 01: explain the goal, your role, the tools used, and the outcome.]
+              <h3 class="project-title">BhumiNexus — National Digital Land Governance Platform</h3>
+              <p class="project-stack">
+                <strong>Tech Stack:</strong> FastAPI, Python, scikit-learn, Leaflet.js, GeoJSON, JavaScript, REST APIs
               </p>
-              <a href="#" class="project-link">
-                View Project
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
-              </a>
+              <ul class="project-bullets">
+                <li><strong>GIS Correlation Explorer:</strong> Built an interactive Leaflet.js &amp; GeoJSON choropleth engine mapping land-parcel digitization against litigation rates across 32.8M+ hectares with Pearson correlation analysis (<code>r = -0.764</code>) and corridor buffer analysis.</li>
+                <li><strong>Predictive Policy Risk Simulator:</strong> Developed a scikit-learn multi-variable regression sandbox enabling policy-makers to simulate land acquisition timelines, budget savings (INR 140+ Cr), and delay reductions across 5 infrastructure domains.</li>
+                <li><strong>Backend Infrastructure:</strong> Engineered async FastAPI endpoints for geospatial data streaming, spatial math computation, and real-time scenario recalculation with sub-100ms API response times.</li>
+              </ul>
+              <div class="project-links-row">
+                <a href="https://team-nero-8yh8.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Live Demo
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 2 -->
-          <article class="project-card" data-category="category-2">
+          <!-- Project 2: Mathlete -->
+          <article class="project-card" data-category="realtime">
             <div class="image-placeholder project-placeholder">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">Project 02 Cover Image</span>
-              <span class="placeholder-sub">1200 × 750px</span>
+              <span class="placeholder-title">Mathlete Platform Screenshot Slot</span>
+              <span class="placeholder-sub">Real-Time Multiplayer Gaming &amp; WebRTC Platform</span>
             </div>
             <div class="project-body">
               <div class="project-meta">
-                <span class="tag tag-blue">[Category 2]</span>
-                <span class="project-year">[2026]</span>
+                <span class="tag tag-blue">WebRTC &amp; Socket.IO</span>
+                <span class="project-year">2026</span>
               </div>
-              <h3 class="project-title">[Project 02 Title]</h3>
-              <p class="project-desc">
-                [Brief description of Project 02: explain the goal, your role, the tools used, and the outcome.]
+              <h3 class="project-title">Mathlete (Matiks-Inspired) — Multiplayer Gaming &amp; WebRTC Platform</h3>
+              <p class="project-stack">
+                <strong>Tech Stack:</strong> Node.js, Express.js, Socket.IO, WebRTC, JavaScript (ES6+), MongoDB, HTML5 Canvas, Web Audio API
               </p>
-              <a href="#" class="project-link">
-                View Project
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
-              </a>
+              <ul class="project-bullets">
+                <li><strong>Peer-to-Peer WebRTC Engine:</strong> Built a full-mesh audio/video calling system using native <code>RTCPeerConnection</code> and STUN servers for 1-on-1 calls, multi-peer video rooms, screen sharing, and a draggable glassmorphism UI modal.</li>
+                <li><strong>Socket.IO Infrastructure:</strong> Implemented real-time WebSocket signaling for SDP offer/answer exchange, ICE candidate relay, live presence tracking, friend-request notifications, and synchronized lobby state.</li>
+                <li><strong>8+ Interactive Browser Games &amp; Lobbies:</strong> Designed modular HTML5 Canvas 2D games (Sudoku, CrossMath, Math Snake, 2048, Minimax Tic-Tac-Toe, speed duels) with 4-player lobbies, Passport.js auth, ELO ratings, and MongoDB match history.</li>
+              </ul>
+              <div class="project-links-row">
+                <a href="https://github.com/padmasri-web/Matiks" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub Repository
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 3 -->
-          <article class="project-card" data-category="category-3">
+          <!-- Project 3: FlingCraft -->
+          <article class="project-card project-card-wide" data-category="physics">
             <div class="image-placeholder project-placeholder">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">Project 03 Cover Image</span>
-              <span class="placeholder-sub">1200 × 750px</span>
+              <span class="placeholder-title">FlingCraft Sandbox Screenshot Slot</span>
+              <span class="placeholder-sub">2D Physics Engine &amp; Custom Level Builder</span>
             </div>
             <div class="project-body">
               <div class="project-meta">
-                <span class="tag tag-orange">[Category 3]</span>
-                <span class="project-year">[2025]</span>
+                <span class="tag tag-orange">Matter.js &amp; Full-Stack</span>
+                <span class="project-year">2026</span>
               </div>
-              <h3 class="project-title">[Project 03 Title]</h3>
-              <p class="project-desc">
-                [Brief description of Project 03: explain the goal, your role, the tools used, and the outcome.]
+              <h3 class="project-title">FlingCraft — 2D Physics Engine &amp; Custom Sandbox Web Application</h3>
+              <p class="project-stack">
+                <strong>Tech Stack:</strong> Node.js, Express.js, MongoDB, Matter.js, JavaScript (ES6+), HTML5 Canvas, EJS, Passport.js, OAuth 2.0, Bcrypt
               </p>
-              <a href="#" class="project-link">
-                View Project
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 4 -->
-          <article class="project-card" data-category="category-1">
-            <div class="image-placeholder project-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">Project 04 Cover Image</span>
-              <span class="placeholder-sub">1200 × 750px</span>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="tag tag-blue">[Category 1]</span>
-                <span class="project-year">[2025]</span>
+              <ul class="project-bullets">
+                <li><strong>2D Physics Sandbox Engine:</strong> Developed a full-stack physics game using Matter.js and HTML5 Canvas featuring rigid-body mechanics, elastic slingshot trajectories, dynamic collision detection, and explosive TNT blast propagation.</li>
+                <li><strong>Interactive Custom Level Builder:</strong> Enabled users to design, stack, and test custom levels with real-time dynamic object placement and structural integrity simulation.</li>
+                <li><strong>Auth &amp; Persistence:</strong> Implemented dual-strategy authentication with Passport.js (Local &amp; Google OAuth 2.0), Bcrypt hashing, and MongoDB/Mongoose schemas for user profiles, match history, high scores, and level metrics.</li>
+              </ul>
+              <div class="project-links-row">
+                <a href="https://flingcraft-r9y2.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                  Live Demo
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
               </div>
-              <h3 class="project-title">[Project 04 Title]</h3>
-              <p class="project-desc">
-                [Brief description of Project 04: explain the goal, your role, the tools used, and the outcome.]
-              </p>
-              <a href="#" class="project-link">
-                View Project
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
-              </a>
             </div>
           </article>
         </div>
@@ -207,132 +207,171 @@
     </section>
 
     <!-- ==========================================
-         ABOUT & SKILLS SECTION
+         EXPERIENCE, EDUCATION & ACHIEVEMENTS
          ========================================== -->
-    <section id="about" class="section section-alt">
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Track Record</span>
+            <h2 class="section-title">Open Source Experience &amp; Education</h2>
+          </div>
+          <a href="https://github.com/jhalak101205-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub Contributions</a>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Open Source Experience -->
+          <div class="resume-column">
+            <h3 class="column-heading">Open Source Experience</h3>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">Headlamp (Kubernetes UI)</h4>
+                <span class="resume-date">Sep 2026 — Present</span>
+              </div>
+              <p class="resume-org text-orange">Open Source Contributor • 10 Merged PRs</p>
+              <p class="resume-summary">
+                Contributed to the open-source Kubernetes user-interface project through issue resolution, feature &amp; UI code changes, and active maintainer code reviews.
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">Rocket.Chat</h4>
+                <span class="resume-date">Jul 2026 — Present</span>
+              </div>
+              <p class="resume-org text-orange">Open Source Contributor • 2 Merged PRs</p>
+              <p class="resume-summary">
+                Contributed folder-management enhancements and keyboard-accessibility improvements to the core JavaScript/TypeScript codebase.
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">OpenEverest</h4>
+                <span class="resume-date">2026</span>
+              </div>
+              <p class="resume-org text-orange">Open Source Contributor • 2 Merged PRs</p>
+              <p class="resume-summary">
+                Contributed merged pull requests and codebase improvements to the OpenEverest cloud-native database platform project.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education & Achievements -->
+          <div class="resume-column">
+            <h3 class="column-heading">Education &amp; Achievements</h3>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">Rathinam Institute of Technology</h4>
+                <span class="resume-date">Expected 2029</span>
+              </div>
+              <p class="resume-org text-blue">B.E. in CSE (Artificial Intelligence &amp; Machine Learning)</p>
+              <p class="resume-summary">
+                Bengaluru, Karnataka • <strong>CGPA: 7.7</strong>
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">Mirai School of Technology</h4>
+                <span class="resume-date">Bengaluru</span>
+              </div>
+              <p class="resume-org text-blue">Computer Science &amp; Engineering Program</p>
+              <p class="resume-summary">
+                <strong>CGPA: 8.2</strong>
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">Key Achievements</h4>
+                <span class="resume-date">2026</span>
+              </div>
+              <p class="resume-org text-blue">Open Source Recognition</p>
+              <ul class="achievement-list">
+                <li><strong>GirlScript Summer of Code (GSSoC):</strong> Selected Open Source Contributor.</li>
+                <li><strong>Headlamp (Kubernetes UI):</strong> Active contributor with <strong>10 merged PRs</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TECHNICAL SKILLS & ABOUT PHOTO SECTION
+         ========================================== -->
+    <section id="about" class="section">
       <div class="container about-grid">
         <div class="about-image-col">
           <div class="image-placeholder about-placeholder">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span class="placeholder-title">Secondary / About Photo</span>
-            <span class="placeholder-sub">800 × 600px</span>
+            <span class="placeholder-title">Secondary / Workspace Photo Slot</span>
+            <span class="placeholder-sub">Reserved for a coding setup or event photo</span>
           </div>
         </div>
 
         <div class="about-text-col">
-          <span class="section-label">About Me</span>
-          <h2 class="section-title">A bit more about my background &amp; skills</h2>
+          <span class="section-label">Technical Arsenal</span>
+          <h2 class="section-title">Skills, Frameworks &amp; Core Concepts</h2>
           <p class="about-paragraph">
-            [Paragraph 1 Placeholder: Share your story, background, and what drives your work. Replace this with your personal bio later.]
-          </p>
-          <p class="about-paragraph">
-            [Paragraph 2 Placeholder: Mention your workflow, philosophy, or what you enjoy working on outside of day-to-day projects.]
+            I specialize in end-to-end full-stack engineering — combining performant backend architectures (Node.js, FastAPI, WebSockets, WebRTC) with interactive canvas/GIS frontends and machine learning workflows.
           </p>
 
-          <div class="skills-block">
-            <h3 class="skills-heading">Core Skills &amp; Tools</h3>
-            <div class="skills-list">
-              <span class="skill-chip">[Skill / Tool 01]</span>
-              <span class="skill-chip">[Skill / Tool 02]</span>
-              <span class="skill-chip">[Skill / Tool 03]</span>
-              <span class="skill-chip">[Skill / Tool 04]</span>
-              <span class="skill-chip">[Skill / Tool 05]</span>
-              <span class="skill-chip">[Skill / Tool 06]</span>
-              <span class="skill-chip">[Skill / Tool 07]</span>
-              <span class="skill-chip">[Skill / Tool 08]</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         EXPERIENCE & EDUCATION SECTION
-         ========================================== -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-label">Resume</span>
-            <h2 class="section-title">Experience &amp; Education</h2>
-          </div>
-          <a href="#" class="btn btn-outline">[Download Resume PDF]</a>
-        </div>
-
-        <div class="resume-grid">
-          <!-- Work Experience -->
-          <div class="resume-column">
-            <h3 class="column-heading">Work Experience</h3>
-
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Current Role / Title]</h4>
-                <span class="resume-date">[2025 — Present]</span>
+          <div class="skills-categories">
+            <div class="skill-group">
+              <h3 class="skills-heading">Languages</h3>
+              <div class="skills-list">
+                <span class="skill-chip">C++</span>
+                <span class="skill-chip">JavaScript (ES6+)</span>
+                <span class="skill-chip">TypeScript</span>
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">Kotlin</span>
+                <span class="skill-chip">SQL</span>
               </div>
-              <p class="resume-org text-orange">[Company / Organization Name]</p>
-              <p class="resume-summary">
-                [Short summary of responsibilities, key deliverables, and impact in this role.]
-              </p>
             </div>
 
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Previous Role / Title]</h4>
-                <span class="resume-date">[2023 — 2025]</span>
+            <div class="skill-group">
+              <h3 class="skills-heading">Frontend &amp; Graphics</h3>
+              <div class="skills-list">
+                <span class="skill-chip">React</span>
+                <span class="skill-chip">HTML5 &amp; CSS3</span>
+                <span class="skill-chip">EJS</span>
+                <span class="skill-chip">HTML5 Canvas</span>
+                <span class="skill-chip">Leaflet.js</span>
+                <span class="skill-chip">Web Audio API</span>
               </div>
-              <p class="resume-org text-orange">[Company / Organization Name]</p>
-              <p class="resume-summary">
-                [Short summary of responsibilities, key deliverables, and impact in this role.]
-              </p>
             </div>
 
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Earlier Role / Internship]</h4>
-                <span class="resume-date">[2022 — 2023]</span>
+            <div class="skill-group">
+              <h3 class="skills-heading">Backend, Real-Time &amp; Auth</h3>
+              <div class="skills-list">
+                <span class="skill-chip">Node.js</span>
+                <span class="skill-chip">Express.js</span>
+                <span class="skill-chip">FastAPI</span>
+                <span class="skill-chip">REST APIs</span>
+                <span class="skill-chip">Socket.IO</span>
+                <span class="skill-chip">WebRTC</span>
+                <span class="skill-chip">WebSockets</span>
+                <span class="skill-chip">Passport.js</span>
+                <span class="skill-chip">OAuth 2.0 &amp; Bcrypt</span>
               </div>
-              <p class="resume-org text-orange">[Company / Organization Name]</p>
-              <p class="resume-summary">
-                [Short summary of responsibilities, key deliverables, and impact in this role.]
-              </p>
-            </div>
-          </div>
-
-          <!-- Education & Certifications -->
-          <div class="resume-column">
-            <h3 class="column-heading">Education &amp; Certifications</h3>
-
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Degree / Major Name]</h4>
-                <span class="resume-date">[Year — Year]</span>
-              </div>
-              <p class="resume-org text-blue">[University / College Name]</p>
-              <p class="resume-summary">
-                [Relevant coursework, honors, or activities placeholder.]
-              </p>
             </div>
 
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Certification or Award #1]</h4>
-                <span class="resume-date">[Year]</span>
+            <div class="skill-group">
+              <h3 class="skills-heading">Databases, DevOps &amp; ML/GIS</h3>
+              <div class="skills-list">
+                <span class="skill-chip">MongoDB &amp; Mongoose</span>
+                <span class="skill-chip">Firebase</span>
+                <span class="skill-chip">Docker</span>
+                <span class="skill-chip">Kubernetes (K8s)</span>
+                <span class="skill-chip">Git &amp; GitHub</span>
+                <span class="skill-chip">Matter.js</span>
+                <span class="skill-chip">scikit-learn</span>
+                <span class="skill-chip">GeoJSON &amp; GIS Visualization</span>
               </div>
-              <p class="resume-org text-blue">[Issuing Institution]</p>
-              <p class="resume-summary">
-                [Brief description of certification or achievement.]
-              </p>
-            </div>
-
-            <div class="resume-card">
-              <div class="resume-top">
-                <h4 class="resume-role">[Certification or Award #2]</h4>
-                <span class="resume-date">[Year]</span>
-              </div>
-              <p class="resume-org text-blue">[Issuing Institution]</p>
-              <p class="resume-summary">
-                [Brief description of certification or achievement.]
-              </p>
             </div>
           </div>
         </div>
@@ -347,20 +386,27 @@
         <div class="contact-card">
           <div class="contact-info">
             <span class="section-label">Contact</span>
-            <h2 class="contact-heading">Let’s work together</h2>
+            <h2 class="contact-heading">Let’s build something great</h2>
             <p class="contact-text">
-              Have a project in mind or want to connect? Replace the email and social links below with your details.
+              Currently open to software engineering internships, full-stack roles, and open-source collaborations in Bengaluru or remote.
             </p>
 
-            <a href="mailto:hello@example.com" class="email-link">
-              [your.email@example.com]
-            </a>
+            <div class="contact-details-list">
+              <a href="mailto:jhalak101205@gmail.com" class="email-link">
+                jhalak101205@gmail.com
+              </a>
+              <p class="phone-line">
+                <strong>Phone:</strong> <a href="tel:+919837540587">+91 9837540587</a>
+              </p>
+              <p class="location-line">
+                <strong>Location:</strong> Bengaluru, Karnataka, India
+              </p>
+            </div>
 
             <div class="social-links">
-              <a href="#" class="social-link">[LinkedIn]</a>
-              <a href="#" class="social-link">[GitHub / Portfolio]</a>
-              <a href="#" class="social-link">[Twitter / X]</a>
-              <a href="#" class="social-link">[Instagram]</a>
+              <a href="https://github.com/jhalak101205-cpu" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+              <a href="https://linkedin.com/in/jhalak-yadav-0b17b32b5" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+              <a href="mailto:jhalak101205@gmail.com" class="social-link">Email</a>
             </div>
           </div>
 
@@ -375,7 +421,7 @@
             </div>
             <div class="field">
               <label for="message">Message</label>
-              <textarea id="message" rows="4" placeholder="How can I help you?" required></textarea>
+              <textarea id="message" rows="4" placeholder="Hi Jhalak, I'd love to connect about..." required></textarea>
             </div>
             <button type="submit" class="btn btn-primary btn-full">Send Message</button>
             <p class="form-note" id="formFeedback" hidden></p>
@@ -387,7 +433,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© 2026 [Charu / Your Name]. All rights reserved.</p>
+      <p>© 2026 Jhalak Yadav • Software &amp; Full-Stack Developer (Bengaluru, India)</p>
       <div class="palette-indicator">
         <span class="swatch sw-orange" title="#F3670E"></span>
         <span class="swatch sw-blue" title="#002AF0"></span>
