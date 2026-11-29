@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charu — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Clean Minimal Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        Charu<span class="dot">.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="status-dot"></span>
+            <span>Available for new opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="text-orange">[Charu / Your Name]</span> — <br />
+            <span class="text-blue">[Your Role / Title]</span>
+          </h1>
+
+          <p class="hero-description">
+            [Short intro placeholder: Write 2–3 sentences about who you are, what you specialize in, and the kind of work or impact you create.]
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Selected Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">[X+]</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">[XX+]</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">[Location]</span>
+              <span class="stat-label">Based In</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Picture Placeholder -->
+        <div class="hero-image-wrap">
+          <div class="image-placeholder profile-placeholder">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+            <span class="placeholder-title">Your Portrait Photo</span>
+            <span class="placeholder-sub">Recommended: 800 × 960px</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SELECTED WORK / PROJECTS SECTION
+         ========================================== -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="category-1">[Category 1]</button>
+            <button class="filter-btn" data-filter="category-2">[Category 2]</button>
+            <button class="filter-btn" data-filter="category-3">[Category 3]</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="category-1">
+            <div class="image-placeholder project-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span class="placeholder-title">Project 01 Cover Image</span>
+              <span class="placeholder-sub">1200 × 750px</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag tag-orange">[Category 1]</span>
+                <span class="project-year">[2026]</span>
+              </div>
+              <h3 class="project-title">[Project 01 Title]</h3>
+              <p class="project-desc">
+                [Brief description of Project 01: explain the goal, your role, the tools used, and the outcome.]
+              </p>
+              <a href="#" class="project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="category-2">
+            <div class="image-placeholder project-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span class="placeholder-title">Project 02 Cover Image</span>
+              <span class="placeholder-sub">1200 × 750px</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag tag-blue">[Category 2]</span>
+                <span class="project-year">[2026]</span>
+              </div>
+              <h3 class="project-title">[Project 02 Title]</h3>
+              <p class="project-desc">
+                [Brief description of Project 02: explain the goal, your role, the tools used, and the outcome.]
+              </p>
+              <a href="#" class="project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="category-3">
+            <div class="image-placeholder project-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span class="placeholder-title">Project 03 Cover Image</span>
+              <span class="placeholder-sub">1200 × 750px</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag tag-orange">[Category 3]</span>
+                <span class="project-year">[2025]</span>
+              </div>
+              <h3 class="project-title">[Project 03 Title]</h3>
+              <p class="project-desc">
+                [Brief description of Project 03: explain the goal, your role, the tools used, and the outcome.]
+              </p>
+              <a href="#" class="project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="category-1">
+            <div class="image-placeholder project-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span class="placeholder-title">Project 04 Cover Image</span>
+              <span class="placeholder-sub">1200 × 750px</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag tag-blue">[Category 1]</span>
+                <span class="project-year">[2025]</span>
+              </div>
+              <h3 class="project-title">[Project 04 Title]</h3>
+              <p class="project-desc">
+                [Brief description of Project 04: explain the goal, your role, the tools used, and the outcome.]
+              </p>
+              <a href="#" class="project-link">
+                View Project
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT & SKILLS SECTION
+         ========================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-image-col">
+          <div class="image-placeholder about-placeholder">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span class="placeholder-title">Secondary / About Photo</span>
+            <span class="placeholder-sub">800 × 600px</span>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">A bit more about my background &amp; skills</h2>
+          <p class="about-paragraph">
+            [Paragraph 1 Placeholder: Share your story, background, and what drives your work. Replace this with your personal bio later.]
+          </p>
+          <p class="about-paragraph">
+            [Paragraph 2 Placeholder: Mention your workflow, philosophy, or what you enjoy working on outside of day-to-day projects.]
+          </p>
+
+          <div class="skills-block">
+            <h3 class="skills-heading">Core Skills &amp; Tools</h3>
+            <div class="skills-list">
+              <span class="skill-chip">[Skill / Tool 01]</span>
+              <span class="skill-chip">[Skill / Tool 02]</span>
+              <span class="skill-chip">[Skill / Tool 03]</span>
+              <span class="skill-chip">[Skill / Tool 04]</span>
+              <span class="skill-chip">[Skill / Tool 05]</span>
+              <span class="skill-chip">[Skill / Tool 06]</span>
+              <span class="skill-chip">[Skill / Tool 07]</span>
+              <span class="skill-chip">[Skill / Tool 08]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EXPERIENCE & EDUCATION SECTION
+         ========================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Resume</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+          </div>
+          <a href="#" class="btn btn-outline">[Download Resume PDF]</a>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Work Experience -->
+          <div class="resume-column">
+            <h3 class="column-heading">Work Experience</h3>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Current Role / Title]</h4>
+                <span class="resume-date">[2025 — Present]</span>
+              </div>
+              <p class="resume-org text-orange">[Company / Organization Name]</p>
+              <p class="resume-summary">
+                [Short summary of responsibilities, key deliverables, and impact in this role.]
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Previous Role / Title]</h4>
+                <span class="resume-date">[2023 — 2025]</span>
+              </div>
+              <p class="resume-org text-orange">[Company / Organization Name]</p>
+              <p class="resume-summary">
+                [Short summary of responsibilities, key deliverables, and impact in this role.]
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Earlier Role / Internship]</h4>
+                <span class="resume-date">[2022 — 2023]</span>
+              </div>
+              <p class="resume-org text-orange">[Company / Organization Name]</p>
+              <p class="resume-summary">
+                [Short summary of responsibilities, key deliverables, and impact in this role.]
+              </p>
+            </div>
+          </div>
+
+          <!-- Education & Certifications -->
+          <div class="resume-column">
+            <h3 class="column-heading">Education &amp; Certifications</h3>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Degree / Major Name]</h4>
+                <span class="resume-date">[Year — Year]</span>
+              </div>
+              <p class="resume-org text-blue">[University / College Name]</p>
+              <p class="resume-summary">
+                [Relevant coursework, honors, or activities placeholder.]
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Certification or Award #1]</h4>
+                <span class="resume-date">[Year]</span>
+              </div>
+              <p class="resume-org text-blue">[Issuing Institution]</p>
+              <p class="resume-summary">
+                [Brief description of certification or achievement.]
+              </p>
+            </div>
+
+            <div class="resume-card">
+              <div class="resume-top">
+                <h4 class="resume-role">[Certification or Award #2]</h4>
+                <span class="resume-date">[Year]</span>
+              </div>
+              <p class="resume-org text-blue">[Issuing Institution]</p>
+              <p class="resume-summary">
+                [Brief description of certification or achievement.]
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-label">Contact</span>
+            <h2 class="contact-heading">Let’s work together</h2>
+            <p class="contact-text">
+              Have a project in mind or want to connect? Replace the email and social links below with your details.
+            </p>
+
+            <a href="mailto:hello@example.com" class="email-link">
+              [your.email@example.com]
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-link">[LinkedIn]</a>
+              <a href="#" class="social-link">[GitHub / Portfolio]</a>
+              <a href="#" class="social-link">[Twitter / X]</a>
+              <a href="#" class="social-link">[Instagram]</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="How can I help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-note" id="formFeedback" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 [Charu / Your Name]. All rights reserved.</p>
+      <div class="palette-indicator">
+        <span class="swatch sw-orange" title="#F3670E"></span>
+        <span class="swatch sw-blue" title="#002AF0"></span>
+        <span class="swatch sw-cream" title="#F7F5F0"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
