@@ -78,23 +78,17 @@
           </div>
         </div>
 
-        <!-- Profile Picture Placeholder (Reserved for your photo) -->
+        <!-- Profile Picture -->
         <div class="hero-image-wrap">
-          <div class="image-placeholder profile-placeholder">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="8.5" cy="8.5" r="1.5"></circle>
-              <polyline points="21 15 16 10 5 21"></polyline>
-            </svg>
-            <span class="placeholder-title">Jhalak Yadav — Portrait Slot</span>
-            <span class="placeholder-sub">Drop your profile picture here anytime</span>
+          <div class="profile-photo-frame">
+            <img src="profile.jpg" alt="Jhalak Yadav" class="profile-photo" />
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==========================================
-         FEATURED PROJECTS SECTION
+         FEATURED PROJECTS SECTION (NO IMAGE SLOTS)
          ========================================== -->
     <section id="work" class="section">
       <div class="container">
@@ -115,11 +109,6 @@
         <div class="projects-grid">
           <!-- Project 1: BhumiNexus -->
           <article class="project-card" data-category="gis-ml">
-            <div class="image-placeholder project-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">BhumiNexus Screenshot Slot</span>
-              <span class="placeholder-sub">SIH 2026 Digital Land Governance Platform</span>
-            </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="tag tag-orange">Full-Stack GIS &amp; ML Developer</span>
@@ -145,11 +134,6 @@
 
           <!-- Project 2: Mathlete -->
           <article class="project-card" data-category="realtime">
-            <div class="image-placeholder project-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">Mathlete Platform Screenshot Slot</span>
-              <span class="placeholder-sub">Real-Time Multiplayer Gaming &amp; WebRTC Platform</span>
-            </div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="tag tag-blue">WebRTC &amp; Socket.IO</span>
@@ -174,12 +158,7 @@
           </article>
 
           <!-- Project 3: FlingCraft -->
-          <article class="project-card project-card-wide" data-category="physics">
-            <div class="image-placeholder project-placeholder">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="placeholder-title">FlingCraft Sandbox Screenshot Slot</span>
-              <span class="placeholder-sub">2D Physics Engine &amp; Custom Level Builder</span>
-            </div>
+          <article class="project-card" data-category="physics">
             <div class="project-body">
               <div class="project-meta">
                 <span class="tag tag-orange">Matter.js &amp; Full-Stack</span>
@@ -301,77 +280,71 @@
     </section>
 
     <!-- ==========================================
-         TECHNICAL SKILLS & ABOUT PHOTO SECTION
+         TECHNICAL SKILLS SECTION
          ========================================== -->
     <section id="about" class="section">
-      <div class="container about-grid">
-        <div class="about-image-col">
-          <div class="image-placeholder about-placeholder">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span class="placeholder-title">Secondary / Workspace Photo Slot</span>
-            <span class="placeholder-sub">Reserved for a coding setup or event photo</span>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Technical Arsenal</span>
+            <h2 class="section-title">Skills, Frameworks &amp; Core Concepts</h2>
+            <p class="about-paragraph">
+              I specialize in end-to-end full-stack engineering — combining performant backend architectures (Node.js, FastAPI, WebSockets, WebRTC) with interactive canvas/GIS frontends and machine learning workflows.
+            </p>
           </div>
         </div>
 
-        <div class="about-text-col">
-          <span class="section-label">Technical Arsenal</span>
-          <h2 class="section-title">Skills, Frameworks &amp; Core Concepts</h2>
-          <p class="about-paragraph">
-            I specialize in end-to-end full-stack engineering — combining performant backend architectures (Node.js, FastAPI, WebSockets, WebRTC) with interactive canvas/GIS frontends and machine learning workflows.
-          </p>
-
-          <div class="skills-categories">
-            <div class="skill-group">
-              <h3 class="skills-heading">Languages</h3>
-              <div class="skills-list">
-                <span class="skill-chip">C++</span>
-                <span class="skill-chip">JavaScript (ES6+)</span>
-                <span class="skill-chip">TypeScript</span>
-                <span class="skill-chip">Python</span>
-                <span class="skill-chip">Kotlin</span>
-                <span class="skill-chip">SQL</span>
-              </div>
+        <div class="skills-categories-grid">
+          <div class="skill-group">
+            <h3 class="skills-heading">Languages</h3>
+            <div class="skills-list">
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">JavaScript (ES6+)</span>
+              <span class="skill-chip">TypeScript</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Kotlin</span>
+              <span class="skill-chip">SQL</span>
             </div>
+          </div>
 
-            <div class="skill-group">
-              <h3 class="skills-heading">Frontend &amp; Graphics</h3>
-              <div class="skills-list">
-                <span class="skill-chip">React</span>
-                <span class="skill-chip">HTML5 &amp; CSS3</span>
-                <span class="skill-chip">EJS</span>
-                <span class="skill-chip">HTML5 Canvas</span>
-                <span class="skill-chip">Leaflet.js</span>
-                <span class="skill-chip">Web Audio API</span>
-              </div>
+          <div class="skill-group">
+            <h3 class="skills-heading">Frontend &amp; Graphics</h3>
+            <div class="skills-list">
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">HTML5 &amp; CSS3</span>
+              <span class="skill-chip">EJS</span>
+              <span class="skill-chip">HTML5 Canvas</span>
+              <span class="skill-chip">Leaflet.js</span>
+              <span class="skill-chip">Web Audio API</span>
             </div>
+          </div>
 
-            <div class="skill-group">
-              <h3 class="skills-heading">Backend, Real-Time &amp; Auth</h3>
-              <div class="skills-list">
-                <span class="skill-chip">Node.js</span>
-                <span class="skill-chip">Express.js</span>
-                <span class="skill-chip">FastAPI</span>
-                <span class="skill-chip">REST APIs</span>
-                <span class="skill-chip">Socket.IO</span>
-                <span class="skill-chip">WebRTC</span>
-                <span class="skill-chip">WebSockets</span>
-                <span class="skill-chip">Passport.js</span>
-                <span class="skill-chip">OAuth 2.0 &amp; Bcrypt</span>
-              </div>
+          <div class="skill-group">
+            <h3 class="skills-heading">Backend, Real-Time &amp; Auth</h3>
+            <div class="skills-list">
+              <span class="skill-chip">Node.js</span>
+              <span class="skill-chip">Express.js</span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">REST APIs</span>
+              <span class="skill-chip">Socket.IO</span>
+              <span class="skill-chip">WebRTC</span>
+              <span class="skill-chip">WebSockets</span>
+              <span class="skill-chip">Passport.js</span>
+              <span class="skill-chip">OAuth 2.0 &amp; Bcrypt</span>
             </div>
+          </div>
 
-            <div class="skill-group">
-              <h3 class="skills-heading">Databases, DevOps &amp; ML/GIS</h3>
-              <div class="skills-list">
-                <span class="skill-chip">MongoDB &amp; Mongoose</span>
-                <span class="skill-chip">Firebase</span>
-                <span class="skill-chip">Docker</span>
-                <span class="skill-chip">Kubernetes (K8s)</span>
-                <span class="skill-chip">Git &amp; GitHub</span>
-                <span class="skill-chip">Matter.js</span>
-                <span class="skill-chip">scikit-learn</span>
-                <span class="skill-chip">GeoJSON &amp; GIS Visualization</span>
-              </div>
+          <div class="skill-group">
+            <h3 class="skills-heading">Databases, DevOps &amp; ML/GIS</h3>
+            <div class="skills-list">
+              <span class="skill-chip">MongoDB &amp; Mongoose</span>
+              <span class="skill-chip">Firebase</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Kubernetes (K8s)</span>
+              <span class="skill-chip">Git &amp; GitHub</span>
+              <span class="skill-chip">Matter.js</span>
+              <span class="skill-chip">scikit-learn</span>
+              <span class="skill-chip">GeoJSON &amp; GIS Visualization</span>
             </div>
           </div>
         </div>
@@ -410,20 +383,23 @@
             </div>
           </div>
 
-          <form class="contact-form" id="contactForm">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/jhalak101205@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Portfolio Message for Jhalak Yadav" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
             <div class="field">
               <label for="name">Name</label>
-              <input type="text" id="name" placeholder="Your name" required />
+              <input type="text" id="name" name="name" placeholder="Your name" required />
             </div>
             <div class="field">
               <label for="email">Email</label>
-              <input type="email" id="email" placeholder="you@example.com" required />
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
             </div>
             <div class="field">
               <label for="message">Message</label>
-              <textarea id="message" rows="4" placeholder="Hi Jhalak, I'd love to connect about..." required></textarea>
+              <textarea id="message" name="message" rows="4" placeholder="Hi Jhalak, I'd love to connect about..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
             <p class="form-note" id="formFeedback" hidden></p>
           </form>
         </div>
